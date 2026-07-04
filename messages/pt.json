@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "siteDescription": "Portfolio de Rafael Souza da Silva — Desenvolvedor Senior Fullstack especializado em IoT, Go, mensageria, Laravel, Next.js e otimizacao de performance.",
+    "aboutDescription": "Conheca Rafael Souza da Silva — desenvolvedor senior em IoT, Go, mensageria, Laravel e Next.js."
+  },
+  "nav": {
+    "about": "Sobre",
+    "skills": "Skills",
+    "experience": "Experiencia",
+    "contact": "Contato",
+    "fullAbout": "Sobre completo",
+    "home": "Home",
+    "openMenu": "Abrir menu",
+    "menu": "Menu",
+    "navigation": "Navegacao"
+  },
+  "hero": {
+    "availableForWork": "Disponivel para projetos",
+    "greeting": "Ola, eu sou",
+    "contact": "Entrar em contato",
+    "viewSkills": "Ver skills"
+  },
+  "about": {
+    "eyebrow": "Sobre mim",
+    "title": "IoT, performance e produto",
+    "readMore": "Ler mais sobre mim",
+    "myStory": "Minha historia",
+    "mainStack": "Stack principal",
+    "experience": "Experiencia",
+    "fullSkills": "Skills completas"
+  },
+  "skills": {
+    "eyebrow": "Stack",
+    "title": "Skills & Tecnologias",
+    "description": "Stack aplicada a IoT, telemetria e plataformas SaaS — Go, Laravel, Next.js, Kubernetes e mensageria em producao."
+  },
+  "experience": {
+    "eyebrow": "Carreira",
+    "title": "Experiencia profissional",
+    "description": "Trajetoria em tecnologia logistica — WMS, YMS, telemetria e plataformas SaaS.",
+    "current": "Atual"
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar?",
+    "description": "Estou aberto a novas oportunidades, projetos freelance e parcerias. Me encontre no GitHub, LinkedIn ou por email.",
+    "email": "Email",
+    "copy": "Copiar",
+    "copied": "Email copiado!"
+  },
+  "footer": {
+    "description": "Portfolio de Rafael Souza da Silva — Desenvolvedor Senior Fullstack especializado em IoT, Go, mensageria, Laravel, Next.js e otimizacao de performance.",
+    "builtWith": "Construido com Next.js, Tailwind CSS e shadcn/ui."
+  },
+  "theme": {
+    "toggle": "Alternar tema",
+    "toggleHint": "Alternar tema (D)"
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "English",
+    "pt": "Português"
+  }
+}

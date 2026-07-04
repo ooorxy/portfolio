@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "siteDescription": "Portfolio of Rafael Souza da Silva — Senior Fullstack Developer specialized in IoT, Go, messaging, Laravel, Next.js and performance optimization.",
+    "aboutDescription": "Meet Rafael Souza da Silva — senior developer in IoT, Go, messaging, Laravel and Next.js."
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "contact": "Contact",
+    "fullAbout": "Full about page",
+    "home": "Home",
+    "openMenu": "Open menu",
+    "menu": "Menu",
+    "navigation": "Navigation"
+  },
+  "hero": {
+    "availableForWork": "Available for projects",
+    "greeting": "Hi, I'm",
+    "contact": "Get in touch",
+    "viewSkills": "View skills"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "IoT, performance & product",
+    "readMore": "Read more about me",
+    "myStory": "My story",
+    "mainStack": "Main stack",
+    "experience": "Experience",
+    "fullSkills": "Full skills"
+  },
+  "skills": {
+    "eyebrow": "Stack",
+    "title": "Skills & Technologies",
+    "description": "Stack applied to IoT, telemetry and SaaS platforms — Go, Laravel, Next.js, Kubernetes and production messaging."
+  },
+  "experience": {
+    "eyebrow": "Career",
+    "title": "Professional experience",
+    "description": "Journey in logistics technology — WMS, YMS, telemetry and SaaS platforms.",
+    "current": "Current"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk?",
+    "description": "I'm open to new opportunities, freelance projects and partnerships. Find me on GitHub, LinkedIn or by email.",
+    "email": "Email",
+    "copy": "Copy",
+    "copied": "Email copied!"
+  },
+  "footer": {
+    "description": "Portfolio of Rafael Souza da Silva — Senior Fullstack Developer specialized in IoT, Go, messaging, Laravel, Next.js and performance optimization.",
+    "builtWith": "Built with Next.js, Tailwind CSS and shadcn/ui."
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "toggleHint": "Toggle theme (D)"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "pt": "Português"
+  }
+}
